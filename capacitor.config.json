@@ -1,0 +1,10 @@
+{
+  "appId": "com.nima.gymeverse",
+  "appName": "gymeverse",
+  "webDir": "dist",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

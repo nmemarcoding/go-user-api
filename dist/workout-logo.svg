@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#4F46E5" stroke="#312E81" stroke-width="2"/>
+
+  <!-- Dumbbell icon -->
+  <g transform="translate(100, 100)">
+    <!-- Left weight -->
+    <rect x="-70" y="-12" width="20" height="24" fill="#FCD34D" rx="2"/>
+
+    <!-- Left bar -->
+    <rect x="-48" y="-8" width="30" height="16" fill="#F59E0B" rx="2"/>
+
+    <!-- Center bar -->
+    <rect x="-20" y="-6" width="40" height="12" fill="#10B981" rx="2"/>
+
+    <!-- Right bar -->
+    <rect x="18" y="-8" width="30" height="16" fill="#F59E0B" rx="2"/>
+
+    <!-- Right weight -->
+    <rect x="50" y="-12" width="20" height="24" fill="#FCD34D" rx="2"/>
+
+    <!-- Highlight on weights -->
+    <rect x="-68" y="-10" width="4" height="20" fill="#FDE047" rx="1" opacity="0.6"/>
+    <rect x="52" y="-10" width="4" height="20" fill="#FDE047" rx="1" opacity="0.6"/>
+  </g>
+</svg>
