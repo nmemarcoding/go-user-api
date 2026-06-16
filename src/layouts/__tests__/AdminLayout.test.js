@@ -40,15 +40,15 @@ describe('AdminLayout', () => {
     expect(screen.getByText('Sidebar closed')).toBeInTheDocument();
   });
 
-  it('opens the mobile sidebar via the Menu button', () => {
+  it('opens the mobile menu via the bottom nav More button', () => {
     renderAdmin();
-    fireEvent.click(screen.getByRole('button', { name: /open admin menu/i }));
+    fireEvent.click(screen.getByRole('button', { name: /more admin options/i }));
     expect(screen.getByText('Sidebar open')).toBeInTheDocument();
   });
 
-  it('logs out from the header logout button', () => {
+  it('logs out from the sidebar logout action', () => {
     renderAdmin();
-    fireEvent.click(screen.getByRole('button', { name: /log out/i }));
+    fireEvent.click(screen.getByRole('button', { name: /sidebar logout/i }));
     expect(mockLogout).toHaveBeenCalled();
   });
 });

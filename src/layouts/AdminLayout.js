@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Outlet } from 'react-router-dom';
-import Button from '../components/ui/Button';
 import AdminSidebar from '../components/admin/AdminSidebar';
+import AdminBottomNav from '../components/admin/AdminBottomNav';
 import AdminBreadcrumbs from '../components/admin/AdminBreadcrumbs';
 import useLogout from '../hooks/useLogout';
 
@@ -18,20 +18,13 @@ function AdminLayout() {
           onLogoutClick={logout}
         />
 
-        <div className="min-w-0 flex-1 px-4 py-4 sm:px-5 lg:px-0 lg:py-0">
-          <div className="mb-4 flex items-center justify-between gap-3 lg:hidden">
-            <Button variant="secondary" onClick={() => setIsMobileOpen(true)} aria-label="Open admin menu">
-              Menu
-            </Button>
-            <Button variant="ghost" onClick={logout} aria-label="Log out">
-              Logout
-            </Button>
-          </div>
-
+        <div className="min-w-0 flex-1 px-4 py-4 pb-28 sm:px-5 lg:px-0 lg:py-0 lg:pb-0">
           <AdminBreadcrumbs />
           <Outlet />
         </div>
       </div>
+
+      <AdminBottomNav onMoreClick={() => setIsMobileOpen(true)} />
     </main>
   );
 }
