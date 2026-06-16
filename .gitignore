@@ -18,6 +18,16 @@ profile.cov
 
 # Dependency directories
 vendor/
+node_modules/
+
+# Build / runtime artifacts
+build/
+.cache/
+.firebase/
+*.db
+
+# Claude Code local
+.claude/
 
 # Go workspace file
 go.work
